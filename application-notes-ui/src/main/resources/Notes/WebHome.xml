@@ -42,7 +42,7 @@ $services.localization.render('notes.app.info')
 {{/info}}
 
 #set ($root = "document:$services.model.serialize($doc.documentReference, 'default')")
-{{documentTree root="$root" showTranslations="false" showAttachments="false" /}}
+{{documentTree root="$services.rendering.escape($root, 'xwiki/2.1')" showTranslations="false" showAttachments="false" /}}
 #set($docextras=[])
 {{/velocity}}
 
