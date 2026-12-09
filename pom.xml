@@ -28,7 +28,7 @@
     <version>16.10.0-6</version>
   </parent>
   <artifactId>application-notes-parent</artifactId>
-  <version>1.3</version>
+  <version>1.4-SNAPSHOT</version>
   <name>Notes Application - Parent POM</name>
   <packaging>pom</packaging>
   <description>This application helps the user to see all the notes (pages) created in a space.</description>
@@ -36,7 +36,7 @@
     <connection>scm:git:git://github.com/xwiki-contrib/application-notes.git</connection>
     <developerConnection>scm:git:git@github.com:xwiki-contrib/application-notes.git</developerConnection>
     <url>https://github.com/xwiki-contrib/application-notes</url>
-    <tag>application-notes-parent-1.3</tag>
+    <tag>HEAD</tag>
   </scm>
   <developers>
     <developer>
